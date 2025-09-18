@@ -1,0 +1,11 @@
+#programa1
+#paloma_guadalupe_cibrian_ramos
+lunes=int(input("sueldo_del_lunes"))
+martes=int(input("sueldo_del_martes"))
+miercoles=int(input("sueldo_del_miercoles"))
+jueves=int(input("sueldo_del_jueves"))
+viernes=int(input("sueldo_del_viernes"))
+sabado=int(input("sueldo_del_sabado"))
+total=lunes+martes+miercoles+viernes+sabado
+print("el_total_de_tus_sueldos_es",total)
+print("fin_del_programa")

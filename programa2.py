@@ -1,0 +1,10 @@
+#programa2
+#paloma_guadalupe_cibrian_ramos
+lunes=int(input("ventas_del_lunes"))
+martes=int(input("ventas_del_martes"))
+miercoles=int(input("ventas_del_miercoles"))
+jueves=int(input("ventas_del_jueves"))
+viernes=int(input("ventas_del_viernes"))
+total=lunes+martes+miercoles+viernes
+print("el_total_de_ventas_es",total)
+print("final_del_programa")

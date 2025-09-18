@@ -1,0 +1,12 @@
+#programa7
+#paloma_guadalupe_cibrian_ramos
+numero1=int(input("ingrese_el_primer_numero"))
+numero2=int(input("ingresa_el_segundo_numero"))
+modulo1=numero1%2
+modulo2=numero2%2
+suma=modulo1+modulo2
+print("resultados")
+print("modulo_del_primer_numero",modulo1)
+print("modulo_del_segundo_numero",modulo1,modulo2)
+print("suma_de_los_modulos",suma)
+print("fin_del_programa")

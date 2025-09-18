@@ -1,0 +1,10 @@
+#programa5
+#paloma_guadalupe_cibrian_ramos
+articulo1=int(input("ingresa_el_precio_del_articulo1"))
+articulo2=int(input("ingresa_el_precio_del_articulo2"))
+articulo3=int(input("ingresa_el_precio_del_articulo3"))
+articulo4=int(input("ingresa_el_precio_del_articulo4"))
+articulo5=int(input("ingresa_el_precio_del_articulo5"))
+total=articulo1+articulo2+articulo3+articulo4+articulo5
+print("el_precio_total_es",total)
+print("fin_del_programa")

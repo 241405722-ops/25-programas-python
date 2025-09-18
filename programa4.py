@@ -1,0 +1,11 @@
+#programa4
+#paloma_guadalupe_cibrian_ramos
+nombre=input("ingrese_el_nombre")
+domicilio=input("ingrese_el_domicilio")
+telefono=input("ingrese_el_telefono")
+correo=input("ingrese_el_correo")
+print("nombre",nombre)
+print("domicilio",domicilio)
+print("telefono",telefono)
+print("correo",correo)
+print("fin_del_programa")
